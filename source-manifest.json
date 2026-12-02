@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "files": {
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "27c4e81d552332d3739d12ccef58e89b15d2678b57ebd8163be3e4974d6ff0b8",
+      "source": "azoth/packages/common/.github/pull_request_template.md"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "abf2185d250826109ca488e536c6bddcefe51e104ec876271c652c5d84ebef2e",
+      "source": "azoth/packages/common/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".gitignore": {
+      "sha256": "25ca404b018e3bca3ed3f6d8d12134daaa3d292209ac818cfadc64bd210986ad",
+      "source": "azoth/packages/common/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "e45d4564c9b1277cee2945f946a6eddead5582baeb211c2421ff3650893c33bb",
+      "source": "azoth/packages/libs/window/CMakeLists.txt"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "README.md": {
+      "sha256": "25a3b2bb74d5c1f29697ddf890fa999cf5a71e670a1da85ee9b53861d4037414",
+      "source": "azoth/packages/libs/window/README.md"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothApplyPatches.cmake": {
+      "sha256": "231398e8f38a1c868075c07dd2c0cd90ad6f88f9267931b588636f042b9930a3",
+      "source": "azoth/packages/cmake/AzothApplyPatches.cmake"
+    },
+    "cmake/AzothLibrary.cmake": {
+      "sha256": "994cf2793ee3fc4c9ffc48597eeefd86cc72256fdb6b573b89fb4f6109cf2873",
+      "source": "azoth/packages/cmake/AzothLibrary.cmake"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "84dc0fba388095f008b3613d51dcc7bce6f3a9faa1ad0a376ac0df3120b3b4b2",
+      "source": "azoth/packages/libs/window/cmake/Sources.cmake"
+    },
+    "lib/include/azoth/window/window_system.hpp": {
+      "sha256": "14e814aa906fbc8cab25d1d6a22c4ccbdbe1cfac2b88965cffd971aa5bab8cfd",
+      "source": "azoth/lib/include/azoth/window/window_system.hpp"
+    },
+    "lib/pins/benchmark.cmake": {
+      "sha256": "c39686071ca98966865af51f2da972c46b4629ffcb7645731fc5fd93f263607b",
+      "source": "azoth/lib/pins/benchmark.cmake"
+    },
+    "lib/pins/googletest.cmake": {
+      "sha256": "03ed412348b8d000846a910ec99d23e651bffe0a91d50a684144b60455ac621a",
+      "source": "azoth/lib/pins/googletest.cmake"
+    },
+    "lib/pins/pinned_version.cmake": {
+      "sha256": "215890080cecd6421dbfbf4e868286ead9dab3f0712c366ff295df617fa046ea",
+      "source": "azoth/lib/pins/pinned_version.cmake"
+    },
+    "lib/src/window/sdl3.cmake": {
+      "sha256": "c40d3c444d9ec04ea6e7d0fe016547e7516b814dc25421e1e4062d07019a2213",
+      "source": "azoth/lib/src/window/sdl3.cmake"
+    },
+    "lib/src/window/window_system.cpp": {
+      "sha256": "9b23aaa7de0829e7f8ed64b23b5d80359b2e556cabd160bad2d0f5657a69bd95",
+      "source": "azoth/lib/src/window/window_system.cpp"
+    },
+    "tests/window_system_tests.cpp": {
+      "sha256": "dc2f7b93b5cdb16adcc5c6eaac93c5edba89372f006dbb89ced1212bd839ed67",
+      "source": "azoth/tests/window_system_tests.cpp"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/window/window_system.hpp"
+    ],
+    "SOURCES": [
+      "window/window_system.cpp"
+    ],
+    "PRIVATE_HEADERS": [],
+    "TESTS": [
+      "window_system_tests.cpp"
+    ]
+  }
+}
